@@ -1,6 +1,6 @@
 import classNames from 'classnames';
 import React, { ElementType, FC, HTMLAttributes } from 'react';
-import type { CSSModule } from 'reactstrap/types/lib/utils';
+import type { CSSModule } from '../types/utils';
 import { mapToCssModules } from '../utils';
 
 export type RowColSize = number | string;
