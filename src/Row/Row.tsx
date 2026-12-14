@@ -1,3 +1,11 @@
+/**
+ * Code derived from reactstrap (https://github.com/reactstrap/reactstrap)
+ * Version: v9.2.3
+ * Licensed under the MIT License. See LICENSE-reactstrap for the full
+ * copyright notice and license text.
+ * Modifications: Componente convertito a Typescript
+ */
+
 import classNames from 'classnames';
 import React, { ElementType, FC, HTMLAttributes } from 'react';
 import type { CSSModule } from '../types/utils';
