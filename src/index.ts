@@ -35,7 +35,6 @@ export {
   Popover,
   PopoverBody,
   PopoverHeader,
-  Row,
   Table,
   Tooltip,
   UncontrolledAlert,
@@ -127,6 +126,7 @@ export { Rating } from './Rating/Rating';
 export { ResponsiveImage } from './ResponsiveImage/ResponsiveImage';
 export { Section } from './Section/Section';
 export { Select } from './Select/Select';
+export { Row } from './Row/Row';
 export { Sidebar } from './Sidebar/Sidebar';
 export { Skiplink } from './Skiplink/Skiplink';
 export { SkiplinkItem } from './Skiplink/SkiplinkItem';
@@ -244,6 +244,7 @@ export type { RatingProps } from './Rating/Rating';
 export type { ResponsiveImageProps } from './ResponsiveImage/ResponsiveImage';
 export type { SectionProps } from './Section/Section';
 export type { SelectProps } from './Select/Select';
+export type { RowAttributes, RowProps, RowColSize } from './Row/Row';
 export type { SidebarProps } from './Sidebar/Sidebar';
 export type { SkiplinkProps } from './Skiplink/Skiplink';
 export type { SkiplinkItemProps } from './Skiplink/SkiplinkItem';
@@ -305,7 +306,6 @@ export type {
   PopoverBodyProps,
   PopoverHeaderProps,
   PopoverProps,
-  RowProps,
   TableProps,
   TooltipProps,
   UncontrolledAlertProps,
