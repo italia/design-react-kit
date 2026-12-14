@@ -11,7 +11,6 @@ export {
   CardImgOverlay,
   CardLink,
   CardSubtitle,
-  Col,
   Container,
   Fade,
   Form,
@@ -84,6 +83,7 @@ export { CarouselSlide } from './Carousel/CarouselSlide';
 export { Chip } from './Chips/Chip';
 export { ChipLabel } from './Chips/ChipLabel';
 export { Collapse } from './Collapse/Collapse';
+export { Col } from './Col/Col';
 export { Dimmer } from './Dimmer/Dimmer';
 export { DimmerButtons } from './Dimmer/DimmerButtons';
 export { Dropdown } from './Dropdown/Dropdown';
@@ -188,6 +188,7 @@ export type { CardTitleProps } from './Card/CardTitle';
 export type { CarouselProps } from './Carousel/Carousel';
 export type { ChipProps } from './Chips/Chip';
 export type { ChipLabelProps } from './Chips/ChipLabel';
+export type { ColAttributes, ColProps, ColumnObject, ColumnProp, ColumnSize } from './Col/Col';
 export type { DimmerProps } from './Dimmer/Dimmer';
 export type { DimmerButtonsProps } from './Dimmer/DimmerButtons';
 export type { DropdownProps } from './Dropdown/Dropdown';
@@ -280,7 +281,6 @@ export type {
   CardImgProps,
   CardLinkProps,
   CardSubtitleProps,
-  ColProps,
   ContainerProps,
   FadeProps,
   FormFeedbackProps,
