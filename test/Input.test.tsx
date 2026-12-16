@@ -1,7 +1,7 @@
 
 import { act, fireEvent, render, screen } from '@testing-library/react';
 import React from 'react';
-
+import { renderAct } from './helper';
 import { Button, Icon, Input, preloadIcons } from '../src';
 
 // Icons are now async, so preload them to make it behave in an sync way
@@ -88,8 +88,8 @@ test('should have a testId for resilient UI changes', () => {
   expect(screen.getByTestId('test-id-input')).toBeTruthy();
 });
 
-test('should have an left icon', () => {
-  const { container } = render(<Input
+test('should have an left icon', async() => {
+  const { container } = await renderAct(<Input
     hasIconLeft
     iconLeft={<Icon aria-hidden icon="it-pencil" size="sm" />}
     id="exampleInputIcon"
@@ -104,8 +104,8 @@ test('should have an left icon', () => {
   }
 });
 
-test('should have an left icon and placeholder', () => {
-  const { container } = render(<Input
+test('should have an left icon and placeholder', async () => {
+  const { container } = await renderAct(<Input
     hasIconLeft
     iconLeft={<Icon aria-hidden color="danger" icon="it-pencil" size="sm" />}
     id="exampleInputIconDanger"
@@ -123,8 +123,8 @@ test('should have an left icon and placeholder', () => {
   expect(input).toHaveAttribute('placeholder');
 });
 
-test('should have an left icon and right button', () => {
-  const { container } = render(<Input
+test('should have an left icon and right button', async() => {
+  const { container } = await renderAct(<Input
     buttonRight={<Button color="primary">Invio</Button>}
     hasButtonRight
     hasIconLeft
