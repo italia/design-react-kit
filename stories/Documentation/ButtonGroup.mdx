@@ -1,0 +1,108 @@
+import { ArgTypes, Canvas, Controls, Meta, Story } from '@storybook/addon-docs/blocks';
+import { Code } from 'storybook/internal/components';
+import { Button, ButtonGroup, ButtonToolbar, Callout, CalloutText, CalloutTitle } from '../../src';
+import * as ButtonGroupStories from '../Components/ButtonGroup.stories';
+
+<Meta of={ButtonGroupStories} />
+
+# Gruppo di Bottoni
+
+### Utilizzo
+
+Raggruppa una serie di pulsanti su un'unica riga oppure disponili in una colonna verticale.
+
+<Canvas of={ButtonGroupStories.EsempioInterattivo} />
+<Controls of={ButtonGroupStories.EsempioInterattivo} />
+
+### Varianti di colore
+
+<Canvas of={ButtonGroupStories.ColoriDiversi} />
+
+### Checkbox and Radio Buttons
+
+Combina checkbox e radio button dall'aspetto simile a dei pulsanti, creando un gruppo di pulsanti dall'estetica uniforme.
+
+<Canvas of={ButtonGroupStories.RadioAndCheckButtonGroup} />
+
+### Codice
+
+```tsx
+const [cSelected, setCSelected] = useState<number[]>([]);
+const [rSelected, setRSelected] = useState<number | null>(null);
+
+const onCheckboxBtnClick = (selected: number) => {
+  const index = cSelected.indexOf(selected);
+  if (index < 0) {
+    cSelected.push(selected);
+  } else {
+    cSelected.splice(index, 1);
+  }
+  setCSelected([...cSelected]);
+};
+
+return (
+  <div>
+    <h5>Radio Buttons</h5>
+    <ButtonGroup>
+      <Button color='primary' onClick={() => setRSelected(1)} outline={rSelected !== 1}>
+        Radio 1
+      </Button>
+      <Button color='primary' onClick={() => setRSelected(2)} outline={rSelected !== 2}>
+        Radio 2
+      </Button>
+      <Button color='primary' onClick={() => setRSelected(3)} outline={rSelected !== 3}>
+        Radio 3
+      </Button>
+    </ButtonGroup>
+    <p>Selected: {rSelected}</p>
+
+    <h5>Checkbox Buttons</h5>
+    <ButtonGroup>
+      <Button color='primary' onClick={() => onCheckboxBtnClick(1)} outline={!cSelected.includes(1)}>
+        Checkbox 1
+      </Button>
+      <Button color='primary' onClick={() => onCheckboxBtnClick(2)} outline={!cSelected.includes(2)}>
+        Checkbox 2
+      </Button>
+      <Button color='primary' onClick={() => onCheckboxBtnClick(3)} outline={!cSelected.includes(3)}>
+        Checkbox 3
+      </Button>
+    </ButtonGroup>
+    <p>Selected: {JSON.stringify(cSelected)}</p>
+  </div>
+);
+```
+
+### Toolbar
+
+Combina insiemi di gruppi di pulsanti in barre degli strumenti per pulsanti, utili per creare componenti più complessi. Utilizza classi di utilità, se necessario, per distanziare tra loro gruppi, pulsanti e altri elementi.
+
+<Canvas of={ButtonGroupStories.Toolbar} />
+
+### Dimensioni
+
+Invece di applicare classi di dimensionamento a ogni singolo pulsante all'interno di un gruppo, è sufficiente aggiungere la proprietà `size` a ciascun `ButtonGroup`, includendola anche nel caso in cui si annidino più gruppi.
+
+<Canvas of={ButtonGroupStories.DimensioniDiverse} />
+
+### Annidamento
+
+Inserisci un ButtonGroup all'interno di un altro ButtonGroup quando desideri combinare menu a discesa con una serie di pulsanti.
+
+<Canvas of={ButtonGroupStories.Annidamento} />
+
+### Verticale
+
+Disponi i pulsanti in verticale anziché in orizzontale. <b>In questo caso non sono supportati i menu a discesa associati ai pulsanti (split button dropdown).</b>
+
+<Canvas of={ButtonGroupStories.Verticale} />
+
+## Argomenti componente
+
+### ButtonGroup
+
+<ArgTypes of={ButtonGroup} />
+
+### ButtonToolbar
+
+<ArgTypes of={ButtonToolbar} />

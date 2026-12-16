@@ -1,7 +1,5 @@
 export {
   BreadcrumbItem,
-  ButtonGroup,
-  ButtonToolbar,
   CardColumns,
   CardDeck,
   CardFooter,
@@ -11,7 +9,6 @@ export {
   CardImgOverlay,
   CardLink,
   CardSubtitle,
-  Col,
   Container,
   Fade,
   Form,
@@ -36,7 +33,6 @@ export {
   Popover,
   PopoverBody,
   PopoverHeader,
-  Row,
   Table,
   Tooltip,
   UncontrolledAlert,
@@ -65,6 +61,8 @@ export { BottomNav } from './BottomNav/BottomNav';
 export { BottomNavItem } from './BottomNav/BottomNavItem';
 export { Breadcrumb } from './Breadcrumb/Breadcrumb';
 export { Button } from './Button/Button';
+export { ButtonGroup } from './ButtonGroup/ButtonGroup';
+export { ButtonToolbar } from './ButtonToolbar/ButtonToolbar';
 export { Callout } from './Callout/Callout';
 export { CalloutMoreFooter } from './Callout/CalloutMoreFooter';
 export { CalloutText } from './Callout/CalloutText';
@@ -83,6 +81,7 @@ export { Carousel } from './Carousel/Carousel';
 export { CarouselSlide } from './Carousel/CarouselSlide';
 export { Chip } from './Chips/Chip';
 export { ChipLabel } from './Chips/ChipLabel';
+export { Col } from './Col/Col';
 export { Collapse } from './Collapse/Collapse';
 export { Dimmer } from './Dimmer/Dimmer';
 export { DimmerButtons } from './Dimmer/DimmerButtons';
@@ -125,6 +124,7 @@ export { Pager } from './Pager/Pager';
 export { Progress } from './Progress/Progress';
 export { Rating } from './Rating/Rating';
 export { ResponsiveImage } from './ResponsiveImage/ResponsiveImage';
+export { Row } from './Row/Row';
 export { Section } from './Section/Section';
 export { Select } from './Select/Select';
 export { Sidebar } from './Sidebar/Sidebar';
@@ -172,6 +172,8 @@ export type { BottomNavProps } from './BottomNav/BottomNav';
 export type { BottomNavItemProps } from './BottomNav/BottomNavItem';
 export type { BreadcrumbProps } from './Breadcrumb/Breadcrumb';
 export type { ButtonProps } from './Button/Button';
+export type { ButtonGroupProps } from './ButtonGroup/ButtonGroup';
+export type { ButtonToolbarProps } from './ButtonToolbar/ButtonToolbar';
 export type { CalloutProps } from './Callout/Callout';
 export type { CalloutTextProps } from './Callout/CalloutText';
 export type { CalloutTitleProps } from './Callout/CalloutTitle';
@@ -188,6 +190,7 @@ export type { CardTitleProps } from './Card/CardTitle';
 export type { CarouselProps } from './Carousel/Carousel';
 export type { ChipProps } from './Chips/Chip';
 export type { ChipLabelProps } from './Chips/ChipLabel';
+export type { ColAttributes, ColProps, ColumnObject, ColumnProp, ColumnSize } from './Col/Col';
 export type { DimmerProps } from './Dimmer/Dimmer';
 export type { DimmerButtonsProps } from './Dimmer/DimmerButtons';
 export type { DropdownProps } from './Dropdown/Dropdown';
@@ -241,6 +244,7 @@ export type { PagerProps } from './Pager/Pager';
 export type { ProgressProps } from './Progress/Progress';
 export type { RatingProps } from './Rating/Rating';
 export type { ResponsiveImageProps } from './ResponsiveImage/ResponsiveImage';
+export type { RowAttributes, RowColSize, RowProps } from './Row/Row';
 export type { SectionProps } from './Section/Section';
 export type { SelectProps } from './Select/Select';
 export type { SidebarProps } from './Sidebar/Sidebar';
@@ -269,8 +273,6 @@ export type { VideoProps, VideoSource, VideoTrackSource, VideoYouTube } from './
 export type {
   BreadcrumbItemProps,
   ButtonDropdownProps,
-  ButtonGroupProps,
-  ButtonToolbarProps,
   CardColumnsProps,
   CardDeckProps,
   CardFooterProps,
@@ -280,7 +282,6 @@ export type {
   CardImgProps,
   CardLinkProps,
   CardSubtitleProps,
-  ColProps,
   ContainerProps,
   FadeProps,
   FormFeedbackProps,
@@ -305,7 +306,6 @@ export type {
   PopoverBodyProps,
   PopoverHeaderProps,
   PopoverProps,
-  RowProps,
   TableProps,
   TooltipProps,
   UncontrolledAlertProps,
