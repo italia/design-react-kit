@@ -1,3 +1,6 @@
+import { render } from '@testing-library/react';
+import { act } from 'react';
+
 /**
  * Useful function to check when an error/deprecation log is printed
  * Wraps your component mount/render call with this to test for logs
@@ -19,3 +22,12 @@ export function muteConsoleWithCheck(fn: Function, messageToFilter: string | Reg
   console.error = originalError;
   return result;
 }
+
+// Attende anche le promise in sospeso (es. il caricamento asincrono di Icon)
+export const renderAct = async (ui: React.ReactElement) => {
+  let result!: ReturnType<typeof render>;
+  await act(async () => {
+    result = render(ui);
+  });
+  return result;
+};
