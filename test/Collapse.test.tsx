@@ -1,6 +1,7 @@
 import { act, fireEvent, screen } from '@testing-library/react';
 import { Collapse } from '../src';
 import { renderAct } from './helper';
+import React from 'react';
 
 const mockRaf = () =>
   jest.spyOn(window, 'requestAnimationFrame').mockImplementation((cb) => {
