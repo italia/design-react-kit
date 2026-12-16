@@ -1,8 +1,8 @@
-import React, { FC, ButtonHTMLAttributes, ElementType, Ref } from 'react';
 import classNames from 'classnames';
+import React, { ButtonHTMLAttributes, ElementType, FC, Ref } from 'react';
 
-import { Button as ButtonBase } from 'reactstrap';
 import { CSSModule } from 'reactstrap/types/lib/utils';
+import ButtonBase from './ButtonBase';
 
 // reactstrap wrapper
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
