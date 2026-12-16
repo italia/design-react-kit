@@ -1,7 +1,5 @@
 export {
   BreadcrumbItem,
-  ButtonGroup,
-  ButtonToolbar,
   CardColumns,
   CardDeck,
   CardFooter,
@@ -63,6 +61,8 @@ export { BottomNav } from './BottomNav/BottomNav';
 export { BottomNavItem } from './BottomNav/BottomNavItem';
 export { Breadcrumb } from './Breadcrumb/Breadcrumb';
 export { Button } from './Button/Button';
+export { ButtonGroup } from './ButtonGroup/ButtonGroup';
+export { ButtonToolbar } from './ButtonToolbar/ButtonToolbar';
 export { Callout } from './Callout/Callout';
 export { CalloutMoreFooter } from './Callout/CalloutMoreFooter';
 export { CalloutText } from './Callout/CalloutText';
@@ -172,6 +172,8 @@ export type { BottomNavProps } from './BottomNav/BottomNav';
 export type { BottomNavItemProps } from './BottomNav/BottomNavItem';
 export type { BreadcrumbProps } from './Breadcrumb/Breadcrumb';
 export type { ButtonProps } from './Button/Button';
+export type { ButtonGroupProps } from './ButtonGroup/ButtonGroup';
+export type { ButtonToolbarProps } from './ButtonToolbar/ButtonToolbar';
 export type { CalloutProps } from './Callout/Callout';
 export type { CalloutTextProps } from './Callout/CalloutText';
 export type { CalloutTitleProps } from './Callout/CalloutTitle';
@@ -271,8 +273,6 @@ export type { VideoProps, VideoSource, VideoTrackSource, VideoYouTube } from './
 export type {
   BreadcrumbItemProps,
   ButtonDropdownProps,
-  ButtonGroupProps,
-  ButtonToolbarProps,
   CardColumnsProps,
   CardDeckProps,
   CardFooterProps,
