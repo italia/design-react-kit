@@ -1,14 +1,11 @@
 import React from 'react';
-import {SplideSlide} from '@splidejs/react-splide'
+import { SwiperSlide } from 'swiper/react';
 
-// Splide wrapper
-export const CarouselSlide: React.FC<JSX.IntrinsicElements['li']> = ({
-  children,
-}) => {
+export const CarouselSlide: React.FC<JSX.IntrinsicElements['li']> = ({ children }) => (
+  <SwiperSlide className='h-auto'>
+    <div className='it-single-slide-wrapper h-100'>{children}</div>
+  </SwiperSlide>
+);
 
-  return <SplideSlide>
-    <div className='it-single-slide-wrapper'>
-      {children}
-    </div>
-  </SplideSlide>;
-};
+// Necessario: Swiper riconosce le slide dal displayName
+CarouselSlide.displayName = 'CarouselSwiperSlide';

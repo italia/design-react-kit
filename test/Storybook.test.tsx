@@ -13,6 +13,19 @@ type StoryFile = {
   [name: string]: StoryFn | Meta;
 };
 
+/**
+ * Per evitare che il test del carousel.test.tsx falliscano a causa della generazione casuale di numeri, viene eseguito il mock di Math.random per restituire sempre 0.5.
+ *
+ * <div  aria-live="polite" class="swiper-wrapper" id="swiper-wrapper-1d7edd10bf10be1030" id="swiper-wrapper-21313137ec1101759">
+ */
+beforeEach(() => {
+  jest.spyOn(Math, 'random').mockReturnValue(0.5);
+});
+
+afterEach(() => {
+  jest.restoreAllMocks();
+});
+
 const compose = (entry: StoryFile): ReturnType<typeof composeStories<StoryFile>> => {
   try {
     return composeStories(entry);
