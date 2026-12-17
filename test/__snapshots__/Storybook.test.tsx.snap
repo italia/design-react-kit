@@ -3446,7 +3446,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Carousel Base 1`] = `
     <div
       aria-live="polite"
       class="swiper-wrapper"
-      id="swiper-wrapper-5498374b236568c1"
+      id="swiper-wrapper-6b358b25a5652093"
     >
       <div
         aria-label="1 di 10"
@@ -3958,7 +3958,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Carousel EvidenceImage 1`] 
     <div
       aria-live="polite"
       class="swiper-wrapper"
-      id="swiper-wrapper-37f110bbec1f0c6a2"
+      id="swiper-wrapper-da9b57a53b425f7a"
     >
       <div
         aria-label="1 di 3"
@@ -4254,7 +4254,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Carousel HighImage 1`] = `
     <div
       aria-live="polite"
       class="swiper-wrapper"
-      id="swiper-wrapper-2e3c6ec93e1f6787"
+      id="swiper-wrapper-7f30eda386a4da19"
     >
       <div
         aria-label="1 di 10"
