@@ -7,7 +7,9 @@ import * as CarouselStories from '../Components/Carousel.stories';
 # Carousel
 
 Il componente Carousel permette di scorrere una serie di contenuti ed è
-realizzato attraverso il componente [Splide](https://splidejs.com/integration/react-splide/).
+realizzato attraverso il componente [Swiper](https://swiperjs.com/react).
+
+<b>Dalla versione 5.12.0 il componente non è più basato su Splidejs ma su Swiper</b>
 
 Può essere utilizzato con una serie di immagini, testo o codice personalizzato.
 Include anche il supporto per i controlli e gli indicatori precedente/successivo
@@ -18,7 +20,7 @@ Il carousel può contenere vari tipi di componenti, solitamente cards o immagini
 L'implementazione corrente riprende le varie tipologie di Carousel che possono
 essere trovate in [Bootstrap Italia](https://italia.github.io/bootstrap-italia/docs/componenti/carousel/).
 
-È possibile utilizzare le stesse proprietà del componente Splide nel Carousel
+È possibile utilizzare le stesse proprietà del componente Swiper nel Carousel
 di questo kit.
 
 ## Base
@@ -36,4 +38,3 @@ Esempio di carousel contenente un’immagine associata ad una card “articolo�
 ## Con immagine in alto
 
 <Canvas of={CarouselStories.HighImage} />
-

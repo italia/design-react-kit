@@ -3441,569 +3441,510 @@ exports[`Stories Snapshots Documentazione/Componenti/Carousel Base 1`] = `
 <div>
   <div
     aria-roledescription="Carosello"
-    class="splide it-carousel-wrapper it-carousel-landscape-abstract-three-cols-arrow-visible splide--slide splide--ltr splide--draggable is-active is-initialized"
-    id="splide01"
-    role="region"
+    class="swiper swiper-initialized swiper-horizontal it-carousel-wrapper pb-5 it-carousel-landscape-abstract-three-cols-arrow-visible px-5 px-lg-0"
   >
     <div
-      class="splide__arrows splide__arrows--ltr"
+      aria-live="polite"
+      class="swiper-wrapper"
+      id="swiper-wrapper-5498374b236568c1"
     >
-      <button
-        aria-controls="splide01-track"
-        aria-label="Vai all’ultima slide"
-        class="splide__arrow splide__arrow--prev"
-        type="button"
+      <div
+        aria-label="1 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto swiper-slide-active"
+        role="group"
+        style="margin-right: 24px;"
       >
-        <svg
-          focusable="false"
-          height="40"
-          viewBox="0 0 40 40"
-          width="40"
-          xmlns="http://www.w3.org/2000/svg"
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <path
-            d="m15.5 0.932-4.3 4.38 14.5 14.6-14.5 14.5 4.3 4.4 14.6-14.6 4.4-4.3-4.4-4.4-14.6-14.6z"
-          />
-        </svg>
-      </button>
-      <button
-        aria-controls="splide01-track"
-        aria-label="Slide successiva"
-        class="splide__arrow splide__arrow--next"
-        type="button"
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="2 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto swiper-slide-next"
+        role="group"
+        style="margin-right: 24px;"
       >
-        <svg
-          focusable="false"
-          height="40"
-          viewBox="0 0 40 40"
-          width="40"
-          xmlns="http://www.w3.org/2000/svg"
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <path
-            d="m15.5 0.932-4.3 4.38 14.5 14.6-14.5 14.5 4.3 4.4 14.6-14.6 4.4-4.3-4.4-4.4-14.6-14.6z"
-          />
-        </svg>
-      </button>
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="3 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="4 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="5 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="6 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="7 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="8 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="9 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="10 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
+        >
+          <article
+            class="it-card border rounded shadow-sm"
+          >
+            <h3
+              class="it-card-title "
+            >
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
+              >
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
     </div>
     <div
-      aria-atomic="true"
-      aria-live="polite"
-      class="splide__track splide__track--slide splide__track--ltr splide__track--draggable"
-      id="splide01-track"
-      style="padding-left: 0px; padding-right: 0px;"
+      aria-label="Slide precedente"
+      class="swiper-button-prev swiper-button-lock"
+      role="button"
+      tabindex="0"
     >
-      <ul
-        class="splide__list"
-        id="splide01-list"
-        role="presentation"
-        style="transform: translateX(0px);"
+      <svg
+        class="swiper-navigation-icon"
+        fill="none"
+        height="20"
+        viewBox="0 0.28 11 20"
+        width="11"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <li
-          aria-label="1 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-active is-visible"
-          id="splide01-slide01"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="2 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible is-next"
-          id="splide01-slide02"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="3 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide03"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="4 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide04"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="5 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide05"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="6 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide06"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="7 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide07"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="8 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide08"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="9 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide09"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="10 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide01-slide10"
-          role="tabpanel"
-          style="margin-right: 24px;"
-        >
-          <div
-            class="it-single-slide-wrapper"
-          >
-            <article
-              class="it-card border rounded shadow-sm"
-            >
-              <h3
-                class="it-card-title "
-              >
-                <a
-                  href="#"
-                >
-                  Titolo del contenuto
-                </a>
-              </h3>
-              <div
-                class="it-card-body"
-              >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-      </ul>
+        <path
+          d="M0.38296 20.0762C0.111788 19.805 0.111788 19.3654 0.38296 19.0942L9.19758 10.2796L0.38296 1.46497C0.111788 1.19379 0.111788 0.754138 0.38296 0.482966C0.654131 0.211794 1.09379 0.211794 1.36496 0.482966L10.4341 9.55214C10.8359 9.9539 10.8359 10.6053 10.4341 11.007L1.36496 20.0762C1.09379 20.3474 0.654131 20.3474 0.38296 20.0762Z"
+          fill="currentColor"
+        />
+      </svg>
     </div>
-    <ul
-      aria-label="Seleziona una slide da mostrare"
-      class="splide__pagination splide__pagination--ltr"
-      role="tablist"
+    <div
+      aria-label="Slide successiva"
+      class="swiper-button-next swiper-button-lock"
+      role="button"
+      tabindex="0"
     >
-      <li
-        role="presentation"
+      <svg
+        class="swiper-navigation-icon"
+        fill="none"
+        height="20"
+        viewBox="0 0.28 11 20"
+        width="11"
+        xmlns="http://www.w3.org/2000/svg"
       >
-        <button
-          aria-controls="splide01-slide01 splide01-slide02 splide01-slide03"
-          aria-label="Vai a pagina 1"
-          aria-selected="true"
-          class="splide__pagination__page is-active"
-          role="tab"
-          type="button"
+        <path
+          d="M0.38296 20.0762C0.111788 19.805 0.111788 19.3654 0.38296 19.0942L9.19758 10.2796L0.38296 1.46497C0.111788 1.19379 0.111788 0.754138 0.38296 0.482966C0.654131 0.211794 1.09379 0.211794 1.36496 0.482966L10.4341 9.55214C10.8359 9.9539 10.8359 10.6053 10.4341 11.007L1.36496 20.0762C1.09379 20.3474 0.654131 20.3474 0.38296 20.0762Z"
+          fill="currentColor"
         />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide01-slide04 splide01-slide05 splide01-slide06"
-          aria-label="Vai a pagina 2"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide01-slide07 splide01-slide08 splide01-slide09"
-          aria-label="Vai a pagina 3"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide01-slide08 splide01-slide09 splide01-slide10"
-          aria-label="Vai a pagina 4"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-    </ul>
+      </svg>
+    </div>
+    <div
+      class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-lock"
+    >
+      <span
+        aria-current="true"
+        aria-label="Vai a pagina 1"
+        class="swiper-pagination-bullet swiper-pagination-bullet-active"
+        role="button"
+        tabindex="0"
+      />
+    </div>
+    <span
+      aria-atomic="true"
+      aria-live="assertive"
+      class="swiper-notification"
+    />
   </div>
 </div>
 `;
@@ -4012,334 +3953,294 @@ exports[`Stories Snapshots Documentazione/Componenti/Carousel EvidenceImage 1`] 
 <div>
   <div
     aria-roledescription="Carosello"
-    class="splide it-carousel-wrapper it-carousel-landscape-abstract splide--slide splide--ltr splide--draggable is-active is-initialized"
-    id="splide02"
-    role="region"
+    class="swiper swiper-initialized swiper-horizontal it-carousel-wrapper pb-5 it-carousel-landscape-abstract px-md-4"
   >
     <div
-      aria-atomic="true"
       aria-live="polite"
-      class="splide__track splide__track--slide splide__track--ltr splide__track--draggable"
-      id="splide02-track"
-      style="padding-left: 0px; padding-right: 0px;"
+      class="swiper-wrapper"
+      id="swiper-wrapper-37f110bbec1f0c6a2"
     >
-      <ul
-        class="splide__list"
-        id="splide02-list"
-        role="presentation"
-        style="transform: translateX(0px);"
+      <div
+        aria-label="1 di 3"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto swiper-slide-active"
+        role="group"
+        style="margin-right: 24px;"
       >
-        <li
-          aria-label="1 di 3"
-          aria-roledescription="slide"
-          class="splide__slide is-active is-visible"
-          id="splide02-slide01"
-          role="tabpanel"
-          style="margin-right: 24px;"
+        <div
+          class="it-single-slide-wrapper h-100"
         >
           <div
-            class="it-single-slide-wrapper"
+            class="it-single-slide-wrapper p-2e"
           >
-            <div
-              class="it-single-slide-wrapper p-2e"
+            <article
+              class="it-card it-card-image border it-card-inline rounded shadow-sm"
             >
-              <article
-                class="it-card it-card-image border it-card-inline rounded shadow-sm"
+              <div
+                class="it-card-inline-content"
               >
-                <div
-                  class="it-card-inline-content"
+                <h3
+                  class="it-card-title "
                 >
-                  <h3
-                    class="it-card-title "
+                  <a
+                    href="#"
+                  >
+                    Titolo contenuto editoriale
+                  </a>
+                </h3>
+                <div
+                  class="it-card-body"
+                >
+                  <address
+                    class="it-card-signature"
+                  >
+                    di Maria Verde
+                  </address>
+                  <p
+                    class="it-card-text"
+                  >
+                    Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+                  </p>
+                </div>
+                <footer
+                  class="it-card-related it-card-footer"
+                >
+                  <div
+                    class="it-card-taxonomy"
                   >
                     <a
+                      class="it-card-category it-card-link link-secondary"
                       href="#"
                     >
-                      Titolo contenuto editoriale
-                    </a>
-                  </h3>
-                  <div
-                    class="it-card-body"
-                  >
-                    <address
-                      class="it-card-signature"
-                    >
-                      di Maria Verde
-                    </address>
-                    <p
-                      class="it-card-text"
-                    >
-                      Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                    </p>
-                  </div>
-                  <footer
-                    class="it-card-related it-card-footer"
-                  >
-                    <div
-                      class="it-card-taxonomy"
-                    >
-                      <a
-                        class="it-card-category it-card-link link-secondary"
-                        href="#"
+                      <span
+                        class="visually-hidden"
                       >
-                        <span
-                          class="visually-hidden"
-                        >
-                          Categoria correlata: 
-                        </span>
-                        Categoria
-                      </a>
-                    </div>
-                    <time
-                      class="it-card-date"
-                      datetime="2025-04-22"
-                    >
-                      22 aprile 2025
-                    </time>
-                  </footer>
-                </div>
-                <div
-                  class="it-card-image-wrapper"
-                >
-                  <div
-                    class="ratio ratio-16x9"
-                  >
-                    <figure
-                      class="figure img-full"
-                    >
-                      <img
-                        alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                        src="https://placeholderimage.eu/api/city/800/600"
-                      />
-                    </figure>
+                        Categoria correlata: 
+                      </span>
+                      Categoria
+                    </a>
                   </div>
+                  <time
+                    class="it-card-date"
+                    datetime="2025-04-22"
+                  >
+                    22 aprile 2025
+                  </time>
+                </footer>
+              </div>
+              <div
+                class="it-card-image-wrapper"
+              >
+                <div
+                  class="ratio ratio-16x9"
+                >
+                  <figure
+                    class="figure img-full"
+                  >
+                    <img
+                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                      src="https://placeholderimage.eu/api/city/800/600"
+                    />
+                  </figure>
                 </div>
-              </article>
-            </div>
+              </div>
+            </article>
           </div>
-        </li>
-        <li
-          aria-label="2 di 3"
-          aria-roledescription="slide"
-          class="splide__slide is-visible is-next"
-          id="splide02-slide02"
-          role="tabpanel"
-          style="margin-right: 24px;"
+        </div>
+      </div>
+      <div
+        aria-label="2 di 3"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto swiper-slide-next"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
           <div
-            class="it-single-slide-wrapper"
+            class="it-single-slide-wrapper p-2e"
           >
-            <div
-              class="it-single-slide-wrapper p-2e"
+            <article
+              class="it-card it-card-image border it-card-inline rounded shadow-sm"
             >
-              <article
-                class="it-card it-card-image border it-card-inline rounded shadow-sm"
+              <div
+                class="it-card-inline-content"
               >
-                <div
-                  class="it-card-inline-content"
+                <h3
+                  class="it-card-title "
                 >
-                  <h3
-                    class="it-card-title "
+                  <a
+                    href="#"
+                  >
+                    Titolo contenuto editoriale
+                  </a>
+                </h3>
+                <div
+                  class="it-card-body"
+                >
+                  <address
+                    class="it-card-signature"
+                  >
+                    di Maria Verde
+                  </address>
+                  <p
+                    class="it-card-text"
+                  >
+                    Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+                  </p>
+                </div>
+                <footer
+                  class="it-card-related it-card-footer"
+                >
+                  <div
+                    class="it-card-taxonomy"
                   >
                     <a
+                      class="it-card-category it-card-link link-secondary"
                       href="#"
                     >
-                      Titolo contenuto editoriale
-                    </a>
-                  </h3>
-                  <div
-                    class="it-card-body"
-                  >
-                    <address
-                      class="it-card-signature"
-                    >
-                      di Maria Verde
-                    </address>
-                    <p
-                      class="it-card-text"
-                    >
-                      Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                    </p>
-                  </div>
-                  <footer
-                    class="it-card-related it-card-footer"
-                  >
-                    <div
-                      class="it-card-taxonomy"
-                    >
-                      <a
-                        class="it-card-category it-card-link link-secondary"
-                        href="#"
+                      <span
+                        class="visually-hidden"
                       >
-                        <span
-                          class="visually-hidden"
-                        >
-                          Categoria correlata: 
-                        </span>
-                        Categoria
-                      </a>
-                    </div>
-                    <time
-                      class="it-card-date"
-                      datetime="2025-04-22"
-                    >
-                      22 aprile 2025
-                    </time>
-                  </footer>
-                </div>
-                <div
-                  class="it-card-image-wrapper"
-                >
-                  <div
-                    class="ratio ratio-16x9"
-                  >
-                    <figure
-                      class="figure img-full"
-                    >
-                      <img
-                        alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                        src="https://placeholderimage.eu/api/city/800/600"
-                      />
-                    </figure>
+                        Categoria correlata: 
+                      </span>
+                      Categoria
+                    </a>
                   </div>
+                  <time
+                    class="it-card-date"
+                    datetime="2025-04-22"
+                  >
+                    22 aprile 2025
+                  </time>
+                </footer>
+              </div>
+              <div
+                class="it-card-image-wrapper"
+              >
+                <div
+                  class="ratio ratio-16x9"
+                >
+                  <figure
+                    class="figure img-full"
+                  >
+                    <img
+                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                      src="https://placeholderimage.eu/api/city/800/600"
+                    />
+                  </figure>
                 </div>
-              </article>
-            </div>
+              </div>
+            </article>
           </div>
-        </li>
-        <li
-          aria-label="3 di 3"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide02-slide03"
-          role="tabpanel"
-          style="margin-right: 24px;"
+        </div>
+      </div>
+      <div
+        aria-label="3 di 3"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
           <div
-            class="it-single-slide-wrapper"
+            class="it-single-slide-wrapper p-2e"
           >
-            <div
-              class="it-single-slide-wrapper p-2e"
+            <article
+              class="it-card it-card-image border it-card-inline rounded shadow-sm"
             >
-              <article
-                class="it-card it-card-image border it-card-inline rounded shadow-sm"
+              <div
+                class="it-card-inline-content"
               >
-                <div
-                  class="it-card-inline-content"
+                <h3
+                  class="it-card-title "
                 >
-                  <h3
-                    class="it-card-title "
+                  <a
+                    href="#"
+                  >
+                    Titolo contenuto editoriale
+                  </a>
+                </h3>
+                <div
+                  class="it-card-body"
+                >
+                  <address
+                    class="it-card-signature"
+                  >
+                    di Maria Verde
+                  </address>
+                  <p
+                    class="it-card-text"
+                  >
+                    Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
+                  </p>
+                </div>
+                <footer
+                  class="it-card-related it-card-footer"
+                >
+                  <div
+                    class="it-card-taxonomy"
                   >
                     <a
+                      class="it-card-category it-card-link link-secondary"
                       href="#"
                     >
-                      Titolo contenuto editoriale
-                    </a>
-                  </h3>
-                  <div
-                    class="it-card-body"
-                  >
-                    <address
-                      class="it-card-signature"
-                    >
-                      di Maria Verde
-                    </address>
-                    <p
-                      class="it-card-text"
-                    >
-                      Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.
-                    </p>
-                  </div>
-                  <footer
-                    class="it-card-related it-card-footer"
-                  >
-                    <div
-                      class="it-card-taxonomy"
-                    >
-                      <a
-                        class="it-card-category it-card-link link-secondary"
-                        href="#"
+                      <span
+                        class="visually-hidden"
                       >
-                        <span
-                          class="visually-hidden"
-                        >
-                          Categoria correlata: 
-                        </span>
-                        Categoria
-                      </a>
-                    </div>
-                    <time
-                      class="it-card-date"
-                      datetime="2025-04-22"
-                    >
-                      22 aprile 2025
-                    </time>
-                  </footer>
-                </div>
-                <div
-                  class="it-card-image-wrapper"
-                >
-                  <div
-                    class="ratio ratio-16x9"
-                  >
-                    <figure
-                      class="figure img-full"
-                    >
-                      <img
-                        alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                        src="https://placeholderimage.eu/api/city/800/600"
-                      />
-                    </figure>
+                        Categoria correlata: 
+                      </span>
+                      Categoria
+                    </a>
                   </div>
+                  <time
+                    class="it-card-date"
+                    datetime="2025-04-22"
+                  >
+                    22 aprile 2025
+                  </time>
+                </footer>
+              </div>
+              <div
+                class="it-card-image-wrapper"
+              >
+                <div
+                  class="ratio ratio-16x9"
+                >
+                  <figure
+                    class="figure img-full"
+                  >
+                    <img
+                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                      src="https://placeholderimage.eu/api/city/800/600"
+                    />
+                  </figure>
                 </div>
-              </article>
-            </div>
+              </div>
+            </article>
           </div>
-        </li>
-      </ul>
+        </div>
+      </div>
     </div>
-    <ul
-      aria-label="Seleziona una slide da mostrare"
-      class="splide__pagination splide__pagination--ltr"
-      role="tablist"
+    <div
+      class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-lock"
     >
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide02-slide01"
-          aria-label="Vai alla slide 1"
-          aria-selected="true"
-          class="splide__pagination__page is-active"
-          role="tab"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide02-slide02"
-          aria-label="Vai alla slide 2"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide02-slide03"
-          aria-label="Vai alla slide 3"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-    </ul>
+      <span
+        aria-current="true"
+        aria-label="Vai a pagina 1"
+        class="swiper-pagination-bullet swiper-pagination-bullet-active"
+        role="button"
+        tabindex="0"
+      />
+    </div>
+    <span
+      aria-atomic="true"
+      aria-live="assertive"
+      class="swiper-notification"
+    />
   </div>
 </div>
 `;
@@ -4348,839 +4249,780 @@ exports[`Stories Snapshots Documentazione/Componenti/Carousel HighImage 1`] = `
 <div>
   <div
     aria-roledescription="Carosello"
-    class="splide it-carousel-wrapper it-carousel-landscape-abstract-three-cols splide--slide splide--ltr splide--draggable is-active is-initialized"
-    id="splide03"
-    role="region"
+    class="swiper swiper-initialized swiper-horizontal it-carousel-wrapper pb-5 it-carousel-landscape-abstract-three-cols px-4 px-md-5 px-lg-0"
   >
     <div
-      aria-atomic="true"
       aria-live="polite"
-      class="splide__track splide__track--slide splide__track--ltr splide__track--draggable"
-      id="splide03-track"
-      style="padding-left: 0px; padding-right: 0px;"
+      class="swiper-wrapper"
+      id="swiper-wrapper-2e3c6ec93e1f6787"
     >
-      <ul
-        class="splide__list"
-        id="splide03-list"
-        role="presentation"
-        style="transform: translateX(0px);"
+      <div
+        aria-label="1 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto swiper-slide-active"
+        role="group"
+        style="margin-right: 24px;"
       >
-        <li
-          aria-label="1 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-active is-visible"
-          id="splide03-slide01"
-          role="tabpanel"
-          style="margin-right: 24px;"
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="2 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible is-next"
-          id="splide03-slide02"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="2 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto swiper-slide-next"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="3 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide03"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="3 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="4 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide04"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="4 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="5 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide05"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="5 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="6 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide06"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="6 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="7 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide07"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="7 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="8 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide08"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="8 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="9 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide09"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="9 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-        <li
-          aria-label="10 di 10"
-          aria-roledescription="slide"
-          class="splide__slide is-visible"
-          id="splide03-slide10"
-          role="tabpanel"
-          style="margin-right: 24px;"
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
+      <div
+        aria-label="10 di 10"
+        aria-roledescription="slide"
+        class="swiper-slide h-auto"
+        role="group"
+        style="margin-right: 24px;"
+      >
+        <div
+          class="it-single-slide-wrapper h-100"
         >
-          <div
-            class="it-single-slide-wrapper"
+          <article
+            class="it-card it-card-image border it-card-height-full rounded shadow-sm"
           >
-            <article
-              class="it-card it-card-image border it-card-height-full rounded shadow-sm"
+            <h3
+              class="it-card-title"
             >
-              <h3
-                class="it-card-title"
+              <a
+                href="#"
+              >
+                Titolo del contenuto
+              </a>
+            </h3>
+            <div
+              class="it-card-image-wrapper"
+            >
+              <div
+                class="ratio ratio-16x9"
+              >
+                <figure
+                  class="figure img-full"
+                >
+                  <img
+                    alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
+                    src="https://placeholderimage.eu/api/city/800/600"
+                  />
+                </figure>
+              </div>
+            </div>
+            <div
+              class="it-card-body"
+            >
+              <p
+                class="it-card-text"
+              >
+                Questo è un testo breve.
+              </p>
+            </div>
+            <footer
+              class="it-card-related it-card-footer"
+            >
+              <div
+                class="it-card-taxonomy"
               >
                 <a
+                  class="it-card-category it-card-link link-secondary"
                   href="#"
                 >
-                  Titolo del contenuto
+                  <span
+                    class="visually-hidden"
+                  >
+                    Categoria correlata: 
+                  </span>
+                  Categoria
                 </a>
-              </h3>
-              <div
-                class="it-card-image-wrapper"
-              >
-                <div
-                  class="ratio ratio-16x9"
-                >
-                  <figure
-                    class="figure img-full"
-                  >
-                    <img
-                      alt="Breve descrizione immagine se ha senso nel contesto, marcare altrimenti come decorativa lasciando l'alt applicato ma vuoto."
-                      src="https://placeholderimage.eu/api/city/800/600"
-                    />
-                  </figure>
-                </div>
               </div>
-              <div
-                class="it-card-body"
+              <time
+                class="it-card-date"
+                datetime="2025-04-22"
               >
-                <p
-                  class="it-card-text"
-                >
-                  Questo è un testo breve.
-                </p>
-              </div>
-              <footer
-                class="it-card-related it-card-footer"
-              >
-                <div
-                  class="it-card-taxonomy"
-                >
-                  <a
-                    class="it-card-category it-card-link link-secondary"
-                    href="#"
-                  >
-                    <span
-                      class="visually-hidden"
-                    >
-                      Categoria correlata: 
-                    </span>
-                    Categoria
-                  </a>
-                </div>
-                <time
-                  class="it-card-date"
-                  datetime="2025-04-22"
-                >
-                  22 aprile 2025
-                </time>
-              </footer>
-            </article>
-          </div>
-        </li>
-      </ul>
+                22 aprile 2025
+              </time>
+            </footer>
+          </article>
+        </div>
+      </div>
     </div>
-    <ul
-      aria-label="Seleziona una slide da mostrare"
-      class="splide__pagination splide__pagination--ltr"
-      role="tablist"
+    <div
+      class="swiper-pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal swiper-pagination-lock"
     >
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide03-slide01 splide03-slide02 splide03-slide03"
-          aria-label="Vai a pagina 1"
-          aria-selected="true"
-          class="splide__pagination__page is-active"
-          role="tab"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide03-slide04 splide03-slide05 splide03-slide06"
-          aria-label="Vai a pagina 2"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide03-slide07 splide03-slide08 splide03-slide09"
-          aria-label="Vai a pagina 3"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-      <li
-        role="presentation"
-      >
-        <button
-          aria-controls="splide03-slide08 splide03-slide09 splide03-slide10"
-          aria-label="Vai a pagina 4"
-          class="splide__pagination__page"
-          role="tab"
-          tabindex="-1"
-          type="button"
-        />
-      </li>
-    </ul>
+      <span
+        aria-current="true"
+        aria-label="Vai a pagina 1"
+        class="swiper-pagination-bullet swiper-pagination-bullet-active"
+        role="button"
+        tabindex="0"
+      />
+    </div>
+    <span
+      aria-atomic="true"
+      aria-live="assertive"
+      class="swiper-notification"
+    />
   </div>
 </div>
 `;
