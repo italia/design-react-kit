@@ -1,6 +1,7 @@
 import { ArgTypes, Canvas, Controls, Meta, Story } from '@storybook/addon-docs/blocks';
 import { Code } from 'storybook/internal/components';
 import * as CarouselStories from '../Components/Carousel.stories';
+import { Carousel, CarouselSlide } from '../../src';
 
 <Meta of={CarouselStories} />
 
@@ -38,3 +39,9 @@ Esempio di carousel contenente un’immagine associata ad una card “articolo�
 ## Con immagine in alto
 
 <Canvas of={CarouselStories.HighImage} />
+
+## Argomenti componente
+
+## Carousel
+
+<ArgTypes of={CarouselStories} />
