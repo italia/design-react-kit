@@ -1,4 +1,4 @@
-import React, { FC, HTMLAttributes } from 'react';
+import React, { ElementType, FC, HTMLAttributes } from 'react';
 import classNames from 'classnames';
 
 import { Icon } from '../Icon/Icon';
@@ -12,6 +12,8 @@ export interface HeaderSearchProps extends HTMLAttributes<HTMLElement> {
   iconName: string;
   /** Indirizzo di indirizzamento al click dell'icona */
   href?: string;
+  /** Componente da usare per il link, ad esempio il componente Link di un router (Next.js, React Router) per la navigazione lato client. Riceve `href`, `className` e `aria-label`. */
+  tag?: ElementType;
   testId?: string;
 }
 
@@ -20,6 +22,7 @@ export const HeaderSearch: FC<HeaderSearchProps> = ({
   label,
   href,
   iconName = 'it-search',
+  tag: Tag = 'a',
   testId,
   ...attributes
 }) => {
@@ -27,9 +30,9 @@ export const HeaderSearch: FC<HeaderSearchProps> = ({
   return (
     <div className={classes} {...attributes} data-testid={testId}>
       {label && <span className='d-none d-md-block'>{label}</span>}
-      <a className='search-link rounded-icon' aria-label={label} href={href}>
+      <Tag className='search-link rounded-icon' aria-label={label} href={href}>
         <Icon icon={iconName} />
-      </a>
+      </Tag>
     </div>
   );
 };
