@@ -2,7 +2,7 @@ import React from 'react';
 import { render } from '@testing-library/react';
 
 
-import { Header } from '../src';
+import { Header, HeaderSearch } from '../src';
 
 // Test for regressions #801
 test('Should not have a theme set by default', () => {
@@ -21,4 +21,26 @@ test('Should respect the theme passed', () => {
 it('should have a testId for resilient UI changes', () => {
   const header = render(<Header type='center' testId={'test-id-header'} />);
   expect(header.getByTestId('test-id-header')).toBeTruthy();
+});
+
+describe('HeaderSearch', () => {
+  it('should render a plain link by default', () => {
+    const { getByRole } = render(<HeaderSearch label='Cerca' iconName='it-search' href='/cerca' />);
+    const link = getByRole('link', { name: 'Cerca' });
+    expect(link.tagName).toBe('A');
+    expect(link).toHaveAttribute('href', '/cerca');
+    expect(link).toHaveClass('search-link', 'rounded-icon');
+  });
+
+  it('should render the link with a custom component passed as tag', () => {
+    const RouterLink = ({ href, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement>) => (
+      <a data-router-link href={href} {...props} />
+    );
+    const { getByRole } = render(<HeaderSearch label='Cerca' iconName='it-search' href='/cerca' tag={RouterLink} />);
+    const link = getByRole('link', { name: 'Cerca' });
+    expect(link).toHaveAttribute('data-router-link');
+    expect(link).toHaveAttribute('href', '/cerca');
+    expect(link).toHaveClass('search-link', 'rounded-icon');
+    expect(link.querySelector('svg')).toBeTruthy();
+  });
 });
