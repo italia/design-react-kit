@@ -237,7 +237,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Accordion GruppiDiElementiR
     <div
       class="accordion-item"
     >
-      <div
+      <h2
         class="accordion-header"
       >
         <button
@@ -247,7 +247,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Accordion GruppiDiElementiR
         >
           Elemento Richiudibile #1
         </button>
-      </div>
+      </h2>
       <div
         class="collapse"
       >
@@ -261,7 +261,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Accordion GruppiDiElementiR
     <div
       class="accordion-item"
     >
-      <div
+      <h2
         class="accordion-header"
       >
         <button
@@ -271,7 +271,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Accordion GruppiDiElementiR
         >
           Elemento Richiudibile #2
         </button>
-      </div>
+      </h2>
       <div
         class="collapse"
       >
@@ -285,7 +285,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Accordion GruppiDiElementiR
     <div
       class="accordion-item"
     >
-      <div
+      <h2
         class="accordion-header"
       >
         <button
@@ -295,7 +295,7 @@ exports[`Stories Snapshots Documentazione/Componenti/Accordion GruppiDiElementiR
         >
           Elemento Richiudibile #3
         </button>
-      </div>
+      </h2>
       <div
         class="collapse"
       >

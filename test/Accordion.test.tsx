@@ -41,6 +41,21 @@ describe('Accordion component', () => {
     expect(container.getElementsByClassName('accordion-button collapsed').length).toBe(1);
   });
 
+  it('should wrap the header button in a div by default', () => {
+    render(<AccordionHeader testId='header'>Content</AccordionHeader>);
+
+    expect(screen.getByTestId('header').tagName).toBe('DIV');
+    expect(screen.queryByRole('heading')).toBeNull();
+  });
+
+  it('should wrap the header button in the element passed as wrapTag', () => {
+    render(<AccordionHeader wrapTag='h3'>Content</AccordionHeader>);
+
+    const heading = screen.getByRole('heading', { level: 3, name: 'Content' });
+    expect(heading).toHaveClass('accordion-header');
+    expect(heading).toContainElement(screen.getByRole('button', { name: 'Content' }));
+  });
+
   it('should have a testId for resilient UI changes', () => {
     const collapse = render(<Accordion testId={'test-id-accordion'}>Content</Accordion>);
     expect(collapse.getByTestId('test-id-accordion')).toBeTruthy();
