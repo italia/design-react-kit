@@ -4,6 +4,8 @@ import React, { ElementType, FC, HTMLAttributes, ReactNode } from 'react';
 export interface AccordionHeaderProps extends HTMLAttributes<HTMLElement> {
   /** Utilizzarlo in caso di utilizzo di componenti personalizzati */
   tag?: ElementType;
+  /** Elemento che racchiude il bottone. Usare un titolo (es. `h2` o `h3`, secondo la struttura della pagina) quando il bottone è anche il titolo della sezione che segue. Di default un `div` */
+  wrapTag?: ElementType;
   /** Classi aggiuntive da usare per il componente AccordionHeader */
   className?: string;
   /** Utilizzare questo attributo per indicare se l'elemento è attivo o no */
@@ -18,6 +20,7 @@ export interface AccordionHeaderProps extends HTMLAttributes<HTMLElement> {
 export const AccordionHeader: FC<AccordionHeaderProps> = ({
   className,
   tag = 'button',
+  wrapTag: WrapTag = 'div',
   active = false,
   append,
   onToggle,
@@ -29,7 +32,7 @@ export const AccordionHeader: FC<AccordionHeaderProps> = ({
     collapsed: !active
   });
   return (
-    <div className='accordion-header' data-testid={testId}>
+    <WrapTag className='accordion-header' data-testid={testId}>
       <Tag
         aria-expanded={active ? 'true' : 'false'}
         className={toggleClasses}
@@ -38,6 +41,6 @@ export const AccordionHeader: FC<AccordionHeaderProps> = ({
         {...(tag === 'button' && { type: 'button' })}
       ></Tag>
       {append}
-    </div>
+    </WrapTag>
   );
 };
