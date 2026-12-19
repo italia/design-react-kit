@@ -31,7 +31,9 @@ Gli elementi richiudibili sono molto spesso mostrati in gruppo, tipicamente usat
     <CalloutText>
       Nell’esempio di codice ogni elemento <Code>&lt;button&gt;</Code> è inserito all’interno di un elemento &lt;h2&gt;
       (o altro livello h in funzione del contesto) in quanto, frequentemente, i pulsanti di azione di un accordion sono
-      anche i titoli della sezione che segue.
+      anche i titoli della sezione che segue. Per ottenere questo risultato, indica il livello del titolo nell’attributo{' '}
+      <Code>wrapTag</Code> di <Code>AccordionHeader</Code>: se omesso, il pulsante è racchiuso in un{' '}
+      <Code>&lt;div&gt;</Code>. Anche il contenuto passato con <Code>append</Code> viene inserito in questo elemento.
     </CalloutText>
   </Callout>
 </div>
@@ -46,6 +48,7 @@ return (
   <Accordion>
     <AccordionItem>
       <AccordionHeader
+        wrapTag='h2'
         active={collapseElementOpen === '1'}
         onToggle={() => setCollapseElement(collapseElementOpen !== '1' ? '1' : '')}
       >
@@ -58,6 +61,7 @@ return (
     </AccordionItem>
     <AccordionItem>
       <AccordionHeader
+        wrapTag='h2'
         active={collapseElementOpen === '2'}
         onToggle={() => setCollapseElement(collapseElementOpen !== '2' ? '2' : '')}
       >
@@ -70,6 +74,7 @@ return (
     </AccordionItem>
     <AccordionItem>
       <AccordionHeader
+        wrapTag='h2'
         active={collapseElementOpen === '3'}
         onToggle={() => setCollapseElement(collapseElementOpen !== '3' ? '3' : '')}
       >

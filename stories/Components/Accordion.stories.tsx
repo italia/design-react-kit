@@ -21,7 +21,7 @@ const GruppiDiElementiRichiudibiliWithHooks = () => {
   return (
     <Accordion>
       <AccordionItem>
-        <AccordionHeader active={collapseElementOpen === "1"} onToggle={() => setCollapseElement(collapseElementOpen !== "1" ? "1" : "")}>
+        <AccordionHeader wrapTag="h2" active={collapseElementOpen === "1"} onToggle={() => setCollapseElement(collapseElementOpen !== "1" ? "1" : "")}>
           Elemento Richiudibile #1
         </AccordionHeader>
         <AccordionBody active={collapseElementOpen === "1"}>
@@ -30,7 +30,7 @@ const GruppiDiElementiRichiudibiliWithHooks = () => {
         </AccordionBody>
       </AccordionItem>
       <AccordionItem>
-        <AccordionHeader active={collapseElementOpen === "2"} onToggle={() => setCollapseElement(collapseElementOpen !== "2" ? "2" : "")}>
+        <AccordionHeader wrapTag="h2" active={collapseElementOpen === "2"} onToggle={() => setCollapseElement(collapseElementOpen !== "2" ? "2" : "")}>
           Elemento Richiudibile #2
         </AccordionHeader>
         <AccordionBody active={collapseElementOpen === "2"}>
@@ -39,7 +39,7 @@ const GruppiDiElementiRichiudibiliWithHooks = () => {
         </AccordionBody>
       </AccordionItem>
       <AccordionItem>
-        <AccordionHeader active={collapseElementOpen === "3"} onToggle={() => setCollapseElement(collapseElementOpen !== "3" ? "3" : "")}>
+        <AccordionHeader wrapTag="h2" active={collapseElementOpen === "3"} onToggle={() => setCollapseElement(collapseElementOpen !== "3" ? "3" : "")}>
           Elemento Richiudibile #3
         </AccordionHeader>
         <AccordionBody active={collapseElementOpen === "3"}>
