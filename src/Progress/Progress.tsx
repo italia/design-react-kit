@@ -50,6 +50,16 @@ export const Progress: FC<ProgressProps> = ({
     [`bg-${color}`]: color
   });
 
+  // An indeterminate progress bar has no value: Bootstrap Italia drops the aria- attributes
+  const valueAttributes = indeterminate
+    ? {}
+    : {
+        style: { width: numericValue + '%' },
+        'aria-valuenow': numericValue,
+        'aria-valuemin': 0,
+        'aria-valuemax': 100
+      };
+
   if (label && numericValue) {
     return (
       <Tag className={wrapperClasses} data-testid={testId}>
@@ -58,15 +68,7 @@ export const Progress: FC<ProgressProps> = ({
           {numericValue + '%'}
         </div>
         <Tag className={secondaryWrapperClasses}>
-          <div
-            {...attributes}
-            className={classes}
-            role='progressbar'
-            style={{ width: numericValue + '%' }}
-            aria-valuenow={numericValue}
-            aria-valuemin={0}
-            aria-valuemax={100}
-          />
+          <div {...attributes} className={classes} role='progressbar' {...valueAttributes} />
         </Tag>
       </Tag>
     );
@@ -77,15 +79,7 @@ export const Progress: FC<ProgressProps> = ({
       <div className='progress-bar-label'>
         <span className='visually-hidden'>{label}</span>
       </div>
-      <div
-        {...attributes}
-        className={classes}
-        role='progressbar'
-        style={{ width: numericValue + '%' }}
-        aria-valuenow={numericValue}
-        aria-valuemin={0}
-        aria-valuemax={100}
-      />
+      <div {...attributes} className={classes} role='progressbar' {...valueAttributes} />
     </Tag>
   );
 };

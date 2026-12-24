@@ -46,3 +46,12 @@ test('should have a testId for resilient UI changes', () => {
 
   expect(screen.getByTestId('test-id-progress')).toBeTruthy();
 });
+
+test('Should not set aria value attributes on an indeterminate progress bar', () => {
+  render(<Progress indeterminate label='In elaborazione...' />);
+  const bar = screen.getByRole('progressbar');
+
+  expect(bar).not.toHaveAttribute('aria-valuenow');
+  expect(bar).not.toHaveAttribute('aria-valuemin');
+  expect(bar).not.toHaveAttribute('aria-valuemax');
+});
