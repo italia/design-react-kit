@@ -11282,9 +11282,6 @@ exports[`Stories Snapshots Documentazione/Componenti/Progress ProgressoIndetermi
       </span>
     </div>
     <div
-      aria-valuemax="100"
-      aria-valuemin="0"
-      aria-valuenow="NaN"
       class="progress-bar"
       role="progressbar"
     />
