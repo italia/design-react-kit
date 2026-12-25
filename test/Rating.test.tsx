@@ -122,6 +122,28 @@ describe('Rating', () => {
     });
   });
 
+  describe('Inputs', () => {
+    it('Should not change the inputs array', () => {
+      const inputs = ['star1c', 'star2c', 'star3c', 'star4c', 'star5c'];
+      render(<Rating value={4} inputs={inputs} name='rating' />);
+      expect(inputs).toEqual(['star1c', 'star2c', 'star3c', 'star4c', 'star5c']);
+    });
+
+    it('Should keep the ids of the inputs when rendered again', () => {
+      const inputs = ['star1c', 'star2c', 'star3c', 'star4c', 'star5c'];
+      const { container, rerender } = render(<Rating value={4} inputs={inputs} name='rating' />);
+      rerender(<Rating value={5} inputs={inputs} name='rating' />);
+      const ids = Array.from(container.querySelectorAll('input')).map((input) => [input.id, input.value]);
+      expect(ids).toEqual([
+        ['star5c', '5'],
+        ['star4c', '4'],
+        ['star3c', '3'],
+        ['star2c', '2'],
+        ['star1c', '1']
+      ]);
+    });
+  });
+
   describe('isCustomLegendObject', () => {
     it('Should return true', () => {
       expect(isCustomLegendObject({ content: true, srOnly: true })).toBeTruthy();
