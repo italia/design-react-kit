@@ -60,8 +60,8 @@ export const Rating: FC<RatingProps> = ({
   ...attributes
 }) => {
   // Input data
-  // On the DOM we have to go from 5 to 1
-  const safeInputs = (inputs || []).reverse();
+  // On the DOM we have to go from 5 to 1: reverse a copy, never the caller's array
+  const safeInputs = [...(inputs || [])].reverse();
 
   // Fields
   const labelFn = labelTemplate;
