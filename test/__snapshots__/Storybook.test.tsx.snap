@@ -25715,6 +25715,7 @@ exports[`Stories Snapshots Documentazione/Form/InputNumerico InputNumericoDisabi
       >
         <button
           class="input-number-add"
+          disabled=""
           type="button"
         >
           <span
@@ -25723,6 +25724,7 @@ exports[`Stories Snapshots Documentazione/Form/InputNumerico InputNumericoDisabi
         </button>
         <button
           class="input-number-sub"
+          disabled=""
           type="button"
         >
           <span

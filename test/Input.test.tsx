@@ -150,3 +150,56 @@ it('should have form-control as class', () => {
 
   expect(container.firstChild).toHaveClass('form-control');
 });
+
+describe('number input', () => {
+  const renderNumber = (props: Partial<React.ComponentProps<typeof Input>> = {}) => {
+    render(
+      <Input
+        id='quantity'
+        type='number'
+        label='Quantity'
+        incrementLabel='Increase'
+        decrementLabel='Decrease'
+        defaultValue={1}
+        {...props}
+      />
+    );
+    return {
+      input: screen.getByLabelText<HTMLInputElement>('Quantity'),
+      increase: screen.getByRole('button', { name: 'Increase' }),
+      decrease: screen.getByRole('button', { name: 'Decrease' })
+    };
+  };
+
+  it('should change the value with the buttons', () => {
+    const { input, increase, decrease } = renderNumber();
+    fireEvent.click(increase);
+    expect(input).toHaveValue(2);
+    fireEvent.click(decrease);
+    expect(input).toHaveValue(1);
+  });
+
+  it.each([['disabled'], ['readOnly']])('should not change the value with the buttons when %s', (prop) => {
+    const onChange = jest.fn();
+    const { input, increase, decrease } = renderNumber({ [prop]: true, onChange });
+    expect(increase).toBeDisabled();
+    expect(decrease).toBeDisabled();
+    fireEvent.click(increase);
+    expect(input).toHaveValue(1);
+    expect(onChange).not.toHaveBeenCalled();
+  });
+
+  it('should pass the input to innerRef', () => {
+    const objectRef = React.createRef<HTMLInputElement>();
+    const { input, increase } = renderNumber({ innerRef: objectRef });
+    expect(objectRef.current).toBe(input);
+    fireEvent.click(increase);
+    expect(input).toHaveValue(2);
+  });
+
+  it('should support a callback as innerRef', () => {
+    const callbackRef = jest.fn();
+    const { input } = renderNumber({ innerRef: callbackRef });
+    expect(callbackRef).toHaveBeenCalledWith(input);
+  });
+});
