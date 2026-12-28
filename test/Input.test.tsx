@@ -179,6 +179,16 @@ describe('number input', () => {
     expect(input).toHaveValue(1);
   });
 
+  it.each([['disabled'], ['readOnly']])('should not change the value with the buttons when %s', (prop) => {
+    const onChange = jest.fn();
+    const { input, increase, decrease } = renderNumber({ [prop]: true, onChange });
+    expect(increase).toBeDisabled();
+    expect(decrease).toBeDisabled();
+    fireEvent.click(increase);
+    expect(input).toHaveValue(1);
+    expect(onChange).not.toHaveBeenCalled();
+  });
+
   it('should pass the input to innerRef', () => {
     const objectRef = React.createRef<HTMLInputElement>();
     const { input, increase } = renderNumber({ innerRef: objectRef });
