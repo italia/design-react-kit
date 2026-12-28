@@ -2,6 +2,7 @@ import isNumber from 'is-number';
 import React, {
   ElementType,
   InputHTMLAttributes,
+  MutableRefObject,
   ReactNode,
   Ref,
   useCallback,
@@ -151,7 +152,19 @@ export const Input = ({
     toggleIcon(!hasIcon);
   }, [hasIcon, isHidden]);
 
-  const inputRef = useRef<HTMLInputElement>(null);
+  const inputRef = useRef<HTMLInputElement | null>(null);
+  // The number input needs its own reference for the buttons, next to the one received from outside
+  const setInputRef = useCallback(
+    (element: HTMLInputElement | null) => {
+      inputRef.current = element;
+      if (typeof innerRef === 'function') {
+        innerRef(element);
+      } else if (innerRef) {
+        (innerRef as MutableRefObject<HTMLInputElement | null>).current = element;
+      }
+    },
+    [innerRef]
+  );
 
   // eslint-disable-next-line prefer-const
   let { bsSize, valid, ...rest } = attributes;
@@ -324,7 +337,7 @@ export const Input = ({
             className={inputClasses}
             data-testid={testId}
             type='number'
-            ref={inputRef}
+            ref={setInputRef}
           />
           <span className='input-group-text align-buttons flex-column'>
             <button type='button' className='input-number-add' onClick={() => clickIncrDecr(1)}>
